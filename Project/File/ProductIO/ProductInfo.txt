@@ -1,0 +1,7 @@
+sfs;sfsg;1314.0;Beverages;sfs;ts;France
+coca cola;1354;50.0;Beverages;pran;12-12-24;Bangladesh
+tyrf;ytrf;2443.0;Beverages;jyugf;654;Canada
+Kawser;123;1234.0;Beverages;Parents;26/05/2004;Bangladesh
+Kawser;123;1234.0;Beverages;Parents;26/05/2004;France
+Potato;12323;10.0;Food;Pran;12/12/12;Bangladesh
+Alu;12;123.0;Food;Baba;12/12/12;Bangladesh

@@ -1,0 +1,3 @@
+Kawser;23-*****-3;23;Male;Manager;Dhaka;12000
+Ashfi;23-*****-1;24;Male;Manager;Chittagong;120
+Kousik;23-*****-2;24;Male;Manager;Madaripur;1200
